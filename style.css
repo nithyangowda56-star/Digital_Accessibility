@@ -1,0 +1,80 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #222;
+    margin: 0;
+    padding: 25px;
+    line-height: 1.6;
+}
+
+h1 {
+    text-align: center;
+    color: #174a7e;
+}
+
+h2 {
+    color: #174a7e;
+    margin-top: 25px;
+}
+
+input, select {
+    width: 90%;
+    max-width: 600px;
+    padding: 12px;
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 18px;
+    margin: 6px;
+    background-color: #174a7e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #0d3155;
+}
+
+button:focus,
+input:focus,
+select:focus {
+    outline: 3px solid #ff9800;
+    outline-offset: 3px;
+}
+
+#websiteReport {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    overflow-wrap: anywhere;
+}
+
+.high-contrast {
+    background-color: black;
+    color: white;
+}
+
+.high-contrast h1,
+.high-contrast h2,
+.high-contrast h3 {
+    color: yellow;
+}
+
+.high-contrast #websiteReport {
+    background-color: black;
+    color: white;
+    border: 2px solid white;
+}
+
+.high-contrast button {
+    background-color: yellow;
+    color: black;
+}

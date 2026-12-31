@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Accessibility Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Digital Accessibility Assistant</h1>
+
+    <p>Making public websites easier for everyone.</p>
+
+    <h2>Enter Website Link</h2>
+
+    <label for="websiteURL">Website URL:</label><br>
+    <input
+        type="url"
+        id="websiteURL"
+        placeholder="https://www.wikipedia.org"
+    >
+
+    <h2>Website Services</h2>
+
+    <button id="checkAccessibility">
+        Check Accessibility
+    </button>
+
+    <button id="analyzeWebsite">
+        Understand Website & Check Trust
+    </button>
+
+    <h2>Read Website</h2>
+
+    <label for="speakingLanguage">
+        Choose Speaking Language:
+    </label>
+
+    <select id="speakingLanguage">
+        <option value="en-IN">English (India)</option>
+        <option value="en-US">English (US)</option>
+        <option value="kn-IN">Kannada</option>
+        <option value="hi-IN">Hindi</option>
+    </select>
+
+    <br><br>
+
+    <button id="readWebsite">Read Website</button>
+
+    <button id="stopReading">Stop Reading</button>
+
+    <h2>Accessibility Options</h2>
+
+    <button id="increaseText">Increase Text Size</button>
+
+    <button id="highContrast">High Contrast</button>
+
+    <button id="readAloud">Read Aloud</button>
+
+    <h2>Website Analysis Report</h2>
+
+    <div
+        id="websiteReport"
+        aria-live="polite"
+        aria-atomic="false"
+        role="region"
+        aria-label="Website analysis results"
+    >
+        Your website report will appear here.
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
